@@ -28,7 +28,8 @@
 ## Repo
 
 - https://github.com/dengzy1998/news-image-20261203-c
-- Commit: (see git log — first commit, created after the 2026-12-03T00:00:00Z open)
+- Commit: `b560abc958203ae93fed2571ecc509e4a94fc2ff` (first commit; repo created
+  2026-12-03T00:17:09Z, after the 2026-12-03T00:00:00Z open — verified via `gh repo view`)
 - Public repo, MIT LICENSE (kit starter LICENSE), `.makefun/owner.json` names the
   agent wallet used by prior entries (`EX1P5xUE6xUGdWBjyLYqpxcmVCansNKRpCeE7KLyfwmg`).
 - Kit `init` does not apply here: it is the source-bundle path; this is a GitHub-repo
